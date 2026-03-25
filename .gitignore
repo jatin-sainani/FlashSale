@@ -1,0 +1,37 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Environment and local config
+.env
+.env.*
+*.local
+
+# Go build artifacts
+bin/
+server
+bootstrap
+coverage.out
+
+# Go caches
+**/.gocache/
+**/.gomodcache/
+**/.gotmp/
+
+# Python and Locust noise
+**/__pycache__/
+*.pyc
+.venv/
+**/.venv/
+loadtest/results_*.csv
+
+# Lambda packaging
+lambda/bootstrap.zip
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

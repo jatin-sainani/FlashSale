@@ -1,0 +1,5 @@
+.gocache
+.gotmp
+*.tmp
+*.log
+README.md
